@@ -219,6 +219,13 @@
     body.classList.remove('is-loading');
     body.classList.add('is-ready');
     playType(document.querySelector('.tit__sub'));
+    // 첫 화면 안에 이미 보이는 히어로 요소(하단 10% 구간의 PDF 버튼 등)는 스크롤 없이 바로 등장
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    document.querySelectorAll(heroSel).forEach(function (el) {
+      if (el.hasAttribute('data-type') || el.hasAttribute('data-show-after') || el.querySelector('[data-count]')) return; // 타이핑·카운트 요소는 기존 흐름 유지
+      var r = el.getBoundingClientRect();
+      if (r.top < vh && r.bottom > 0) el.classList.add('is-in');
+    });
     observe(document.querySelectorAll(heroSel));
   }
 
