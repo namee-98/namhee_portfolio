@@ -806,6 +806,6 @@ svg.f { overflow: visible; }
 .kpi-f{margin-top:5px!important;padding:10px 20px;border-radius:7px;background:#f5f5f5;font-family:'Pretendard',sans-serif;font-weight:500;font-size:15px;line-height:18px;color:#000;white-space:nowrap;}
 
 /* PM note (Figma 749:180) + bullet lists (Figma UNORDERED) */
-.pm-note{left:981px;top:893px;font-family:'Pretendard',sans-serif;font-weight:400;font-size:14px;line-height:17px;letter-spacing:0;color:#666;white-space:nowrap;}
+.pm-note{left:924px;top:893px;font-family:'Pretendard',sans-serif;font-weight:400;font-size:14px;line-height:17px;letter-spacing:0;color:#666;white-space:nowrap;}
 .n257_91 .ln,.n257_93_257_91 .ln,.n257_98_257_91 .ln{padding-left:18px;}
 .n257_91 .ln::before,.n257_93_257_91 .ln::before,.n257_98_257_91 .ln::before{content:"•";position:absolute;left:4px;}
